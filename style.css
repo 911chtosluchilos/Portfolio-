@@ -1,0 +1,89 @@
+h1 {
+    text-align: center;
+    color:white;
+
+}
+body {
+    text-align: center;
+    background-image:linear-gradient(to left bottom, lightblue, blue);
+}
+ul {
+    color: darkgray;
+    padding: 5px;
+    border-radius: 15px;
+}
+header {
+    background-color: rgb(176, 92, 254);
+    padding: 10px;
+    border-radius: 10px;
+    margin: 20px;
+}
+h2 {
+    text-align: left;
+}
+.section {
+    text-align: left;
+}
+nav {
+    display: block;
+}
+header nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+
+.nav_work{
+    
+    display: block;
+}
+ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+h3 {
+    color: rgb(17, 3, 83);
+}
+.button{
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px;
+    background-image:linear-gradient(to right bottom, rgb(255, 255, 255), rgb(255, 255, 255));
+    margin: 10px;
+    border-radius: 5px;
+}
+main {
+    text-align: center;
+}
+footer {
+    border-radius: 15px;
+    color: blanchedalmond;
+    border: 5px rgb(67, 3, 75) solid;
+    background-color: blueviolet;
+    margin: 20px;
+}
+footer:hover {
+    color:black;
+    border-radius: 20px;
+    background-color: yellow;
+    border:5px yellowgreen solid;
+    transition: all 0.4s linear;
+}
+
+.section_margin{
+    text-align: left;
+    background-color: rgb(223, 189, 254);
+    margin: 20px;
+    border-radius: 5px;
+    padding: 5px;
+}
+.section_margin:hover {
+  background-color: blueviolet;
+  color:rgb(255, 255, 255);
+  box-shadow: 5px 10px 0px 0px;
+  transition: all 0.2s linear;
+}
+body:hover {
+    background-image:linear-gradient(to right bottom, purple, pink, white);
+}
